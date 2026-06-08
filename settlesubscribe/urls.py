@@ -35,7 +35,12 @@ urlpatterns = [
         "subscription/",
         include(
             [
-                path("", views.subscription, name="subscription"),
+                # path("", views.subscription, name="subscription"),
+                 path(
+                    "",
+                    views.SubscriptionView.as_view(),
+                    name="subscription",
+                ),
                 path(
                     "create-subscription",
                     views.create_subscription,
